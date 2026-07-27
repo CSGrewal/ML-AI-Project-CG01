@@ -73,7 +73,7 @@ Reading each function also required different judgement calls rather than one bl
 
 ## Datasheet
 
-The dataset of collected queries and outputs is documented separately in `DATASHEET.md`, covering why it was collected, what it contains, how it was gathered week by week, what transformations were applied, and where its coverage of the input space is thin.
+The dataset of collected queries and outputs is documented separately in `[DATASHEET.md](https://github.com/CSGrewal/ML-AI-Project-CG01/blob/main/DATASHEET)`, covering why it was collected, what it contains, how it was gathered week by week, what transformations were applied, and where its coverage of the input space is thin.
 
 ## Model card
 
