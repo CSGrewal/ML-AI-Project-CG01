@@ -1,6 +1,6 @@
- MODEL CARD: BBO CAPSTONE OPTIMISATION APPROACH
+ # Model Card: BBO Capstone Optimisation Approach
 
-OVERVIEW
+## Overview
 
 The approach documented here is a manual, iterative black-box optimisation strategy developed for the Black-Box Optimisation Challenge capstone project.
 
@@ -8,7 +8,7 @@ It is version 3 of the approach, reflecting three distinct phases of development
 
 It is not a trained machine learning model in the conventional sense, but rather a rule based decision process, combined for two of the eight functions with a lightweight Gaussian process surrogate model, used to choose one new query per function per week.
 
-INTENDED USE
+## Intended use
 
 This approach is suitable for sequentially optimising unknown functions where only a single scalar output is returned per query, where no gradient or structural information is available, and where the query budget is small relative to the dimensionality of the input space.
 
@@ -18,7 +18,7 @@ It is not well suited to the higher dimensional functions in this project, F7 an
 
 It should also not be treated as a general purpose optimisation method outside the constraints of this project, since it was designed specifically around a one query per function per week budget with no gradient access.
 
-DETAILS
+## Details
 
 The strategy evolved through three phases over the ten rounds.
 
@@ -32,7 +32,7 @@ In week seven, a Gaussian process based surrogate model was introduced specifica
 
 Across all ten rounds, decisions were also informed by tracking each function's best known result to date and by explicitly comparing each week's outcome against that history rather than only against the immediately preceding week.
 
-PERFORMANCE
+## Performance
 
 Performance is tracked as the best output achieved to date for each function, since the objective throughout has been maximisation rather than any target value.
 
@@ -48,7 +48,7 @@ F6, F7 and F8 have shown smaller, noisier movements with occasional new bests fo
 
 No formal metric such as regret or convergence rate has been calculated, since with only ten data points per function and no access to the true optimum, the raw trend in best known output over time is the most honest summary available.
 
-ASSUMPTIONS AND LIMITATIONS
+## Assumptions and limitations
 
 The central assumption behind this approach is that each function changes gradually across its input space and has one main region of high output rather than several separate high regions scattered apart from each other, so that small steps taken from a good result will keep moving toward something better.
 
@@ -60,7 +60,7 @@ A second limitation is that the query budget makes it impossible to properly bal
 
 A third limitation is that the reasoning behind some decisions, such as how much weight to give a short recent trend versus a longer running one, has not been written down as an explicit rule, which means the approach is easier to follow after the fact than to reproduce exactly from the recorded data alone.
 
-ETHICAL CONSIDERATIONS
+## Ethical considerations
 
 Because this approach is used only within an academic capstone project on functions with no real world consequences attached to their outputs, the main ethical consideration is transparency rather than any direct risk of harm.
 
