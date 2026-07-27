@@ -1,6 +1,6 @@
-DATASHEET: BLACK-BOX OPTIMISATION CHALLENGE QUERY DATASET
+# Datasheet: Black-Box Optimisation Challenge Query Dataset
 
-MOTIVATION
+## Motivation
 
 This dataset was created to support a capstone project on black-box optimisation, where the goal is to find input values that produce the highest possible output for eight unknown functions, labelled F1 through F8.
 
@@ -10,7 +10,7 @@ The dataset exists because these functions cannot be inspected directly, have no
 
 The task the dataset supports is choosing, week by week, which input to try next in order to maximise each function's output within a limited number of allowed queries.
 
-COMPOSITION
+## Composition
 
 The dataset consists of paired inputs and outputs for each of the eight functions, collected one pair per function per week.
 
@@ -26,7 +26,7 @@ This is most visible for F1, where testing has concentrated on one central area 
 
 The higher dimensional functions such as F7 and F8 have even sparser coverage relative to the size of their input space, since ten points cannot meaningfully sample a six or eight dimensional region.
 
-COLLECTION PROCESS
+## Collection process
 
 Every input was generated using a bounded random sampling approach in Python, drawing values from a uniform distribution within a range chosen for that week based on the previous result, then rounding to six decimal places.
 
@@ -40,7 +40,7 @@ In week seven, a lightweight Gaussian process based approach was introduced for 
 
 Collection took place over ten weeks, with one query submitted per function per week, so ten input and output pairs were collected per function in total by the time of this datasheet.
 
-PREPROCESSING AND USES
+## Preprocessing and uses
 
 The only transformation applied to the raw data is rounding each input value to six decimal places at the point of generation, and outputs are recorded exactly as returned with no rounding, filtering, or normalisation applied.
 
@@ -52,7 +52,7 @@ It is not intended to be used to draw conclusions about the true underlying shap
 
 It should also not be treated as a representative sample of the input space, since the collection process deliberately concentrates queries around promising regions rather than sampling evenly.
 
-DISTRIBUTION AND MAINTENANCE
+## Distribution and maintenance
 
 The dataset lives in this capstone project's GitHub repository alongside the query generation code and the weekly written reflections, and is intended to be used only within the scope of this course assignment.
 
