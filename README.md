@@ -73,8 +73,8 @@ Reading each function also required different judgement calls rather than one bl
 
 ## Datasheet
 
-The dataset of collected queries and outputs is documented separately in `[DATASHEET.md](https://github.com/CSGrewal/ML-AI-Project-CG01/blob/main/DATASHEET)`, covering why it was collected, what it contains, how it was gathered week by week, what transformations were applied, and where its coverage of the input space is thin.
+The dataset of collected queries and outputs is documented separately in [DATASHEET.md](https://github.com/CSGrewal/ML-AI-Project-CG01/blob/main/DATASHEET.md), covering why it was collected, what it contains, how it was gathered week by week, what transformations were applied, and where its coverage of the input space is thin.
 
 ## Model card
 
-The optimisation approach itself, across all three phases and the split between the surrogate and heuristic tracks, is documented separately in `MODEL_CARD.md`, covering intended use, performance across all eight functions, the core assumption the whole approach rests on, and where it is expected to fail.
+The optimisation approach itself, across all three phases and the split between the surrogate and heuristic tracks, is documented separately in [MODEL_CARD.md](https://github.com/CSGrewal/ML-AI-Project-CG01/blob/main/MODEL_CARD.md), covering intended use, performance across all eight functions, the core assumption the whole approach rests on, and where it is expected to fail.
